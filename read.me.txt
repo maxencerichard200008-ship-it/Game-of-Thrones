@@ -18,6 +18,8 @@ Le déploiement du site est effectué sur le serveur du lycée à l'aide du prot
 
 Auteur : Maxence Richard.
 
+URL du depot : https://github.com/maxencerichard200008-ship-it/Game-of-Thrones 
+
 Formation : BTS CIEL.
 
 Année scolaire : 2026-2027.
