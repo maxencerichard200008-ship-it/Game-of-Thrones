@@ -1,39 +1,430 @@
 
-<nav class="navbar navbar-expand-lg navbar-dark navigation">
-    <div class="container">
+<!DOCTYPE html>
+<html lang="fr">
 
-        <a class="navbar-brand" href="index.html">
-            GAME OF THRONES
-        </a>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menu">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+    <title>Game of Thrones | Le Trône de Fer</title>
 
-        <div class="collapse navbar-collapse" id="menu">
-            <ul class="navbar-nav ms-auto">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
 
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html">
-                        Accueil
-                    </a>
-                </li>
+    <!-- CSS personnel -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="personnages.html">
-                        Personnages
-                    </a>
-                </li>
+<body>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="saisons.html">
-                        Saisons
-                    </a>
-                </li>
+    <!-- NAVIGATION -->
+    <nav class="navbar navbar-expand-lg navbar-dark navigation">
+        <div class="container">
 
-            </ul>
+            <a class="navbar-brand" href="index.html">
+                GAME OF THRONES
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Accueil
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="personnages.html">
+                            Personnages
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="saisons.html">
+                            Saisons
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
         </div>
-    </div>
-</nav>
+    </nav>
+
+
+    <!-- PRESENTATION PRINCIPALE -->
+    <main>
+
+        <section class="presentation">
+
+            <div class="contenu">
+
+                <span class="categorie">
+                    LE TRÔNE. LE POUVOIR. LE DESTIN.
+                </span>
+
+                <h2>GAME OF THRONES</h2>
+
+               <h3>
+    « Le pouvoir se gagne dans le sang et le feu. »
+</h3>
+
+                <p>
+                    Dans un monde où les grandes maisons se disputent
+                    le pouvoir, chaque alliance peut changer le destin
+                    des royaumes. Entre trahisons, batailles et ambitions,
+                    seul le plus puissant pourra prétendre au Trône de Fer.
+                </p>
+
+                <a href="#synopsis" class="btn-decouvrir">
+                    DÉCOUVRIR LA SÉRIE
+                </a>
+
+            </div>
+
+            <div class="image-container">
+
+                <img src="images/game_of_thrones.jpg"
+                     alt="Affiche de Game of Thrones">
+
+            </div>
+
+        </section>
+
+
+        <!-- SYNOPSIS COMPLET -->
+        <section id="synopsis" class="section">
+
+            <span class="categorie">L'HISTOIRE</span>
+
+            <h2>LE DESTIN DES SEPT COURONNES</h2>
+
+            <p class="synopsis-texte">
+
+                Game of Thrones est une série télévisée américaine
+                de fantasy inspirée de la saga littéraire
+                A Song of Ice and Fire de George R. R. Martin.
+
+                L'histoire se déroule principalement sur le continent
+                imaginaire de Westeros, où plusieurs grandes familles
+                nobles se disputent le contrôle du Trône de Fer
+                et le pouvoir sur les Sept Couronnes.
+
+                <br><br>
+
+                Au début de la série, le roi Robert Baratheon demande
+                à son vieil ami Eddard Stark de devenir sa Main,
+                son principal conseiller. Cette nomination entraîne
+                Ned Stark au cœur des intrigues politiques de
+                Port-Réal, où les secrets, les complots et les
+                trahisons menacent l'équilibre du royaume.
+
+                <br><br>
+
+                Au Nord, Jon Snow rejoint la Garde de Nuit afin
+                de défendre le royaume contre les dangers mystérieux
+                qui se cachent au-delà du Mur.
+
+                De l'autre côté de la mer, Daenerys Targaryen,
+                dernière descendante d'une ancienne dynastie royale,
+                cherche à retrouver le trône perdu de sa famille.
+                Avec ses dragons, elle devient progressivement
+                une prétendante majeure au pouvoir.
+
+                <br><br>
+
+                Pendant ce temps, les grandes maisons Stark,
+                Lannister, Baratheon et Targaryen multiplient
+                les alliances et les affrontements pour imposer
+                leur domination.
+
+                <br><br>
+
+                Au fil des huit saisons, les personnages évoluent,
+                les ambitions se confrontent et les royaumes
+                sont bouleversés par des guerres sanglantes.
+
+                Mais alors que les puissants se battent pour
+                le Trône de Fer, une menace ancienne se rapproche :
+                les Marcheurs Blancs.
+
+                <br><br>
+
+                Entre politique, magie, dragons, amour, vengeance
+                et trahisons, Game of Thrones explore les conséquences
+                de la quête du pouvoir et pose une question :
+                jusqu'où peut-on aller pour régner ?
+
+            </p>
+
+        </section>
+
+
+        <!-- FICHE TECHNIQUE -->
+        <section id="informations" class="section">
+
+            <span class="categorie">DANS LES COULISSES</span>
+
+            <h2>FICHE TECHNIQUE</h2>
+
+            <div class="infos-grid">
+
+                <div class="info-card">
+                    <span>CRÉATEURS</span>
+                    <h3>David Benioff et D. B. Weiss</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>ANNÉE DE LANCEMENT</span>
+                    <h3>2011</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>CHAÎNE D'ORIGINE</span>
+                    <h3>HBO</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>GENRE</span>
+                    <h3>Fantasy, Drame, Aventure</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>NOMBRE DE SAISONS</span>
+                    <h3>8 saisons</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>NOMBRE D'ÉPISODES</span>
+                    <h3>73 épisodes</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>PÉRIODE DE DIFFUSION</span>
+                    <h3>2011 - 2019</h3>
+                </div>
+
+                <div class="info-card">
+                    <span>COMPOSITEUR</span>
+                    <h3>Ramin Djawadi</h3>
+                </div>
+
+            </div>
+
+
+            <!-- RECOMPENSES -->
+            <div class="recompenses">
+
+                <span class="categorie">
+                    RECONNAISSANCE INTERNATIONALE
+                </span>
+
+                <h3>59 EMMY AWARDS</h3>
+
+                <p>
+                    Game of Thrones est devenue l'une des séries
+                    les plus récompensées de l'histoire de la télévision.
+                    Elle a remporté 59 Emmy Awards, dont quatre
+                    récompenses pour la meilleure série dramatique.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARROUSEL BOOTSTRAP -->
+        <section class="section maisons">
+
+            <span class="categorie">LES GRANDES FAMILLES</span>
+
+            <h2>LES MAISONS DE WESTEROS</h2>
+
+            <p class="intro-maisons">
+
+                Découvrez les grandes dynasties qui se disputent
+                le pouvoir et le Trône de Fer.
+
+            </p>
+
+
+            <div id="carouselMaisons"
+                 class="carousel slide"
+                 data-bs-ride="false">
+
+                <div class="carousel-inner">
+
+
+                    <!-- STARK -->
+                    <div class="carousel-item active">
+
+                        <div class="maison-card stark">
+
+                            <span class="sigle">❄</span>
+
+                            <h3>MAISON STARK</h3>
+
+                            <h4>L'HIVER VIENT</h4>
+
+                            <p>
+                                Gardienne du Nord, la maison Stark
+                                représente l'honneur, la loyauté
+                                et le devoir. Son siège est Winterfell.
+                            </p>
+
+                            <span class="maison-nom">
+                                WINTERFELL
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LANNISTER -->
+                    <div class="carousel-item">
+
+                        <div class="maison-card lannister">
+
+                            <span class="sigle">♛</span>
+
+                            <h3>MAISON LANNISTER</h3>
+
+                            <h4>JE RUGIS</h4>
+
+                            <p>
+                                Riche et puissante, la maison Lannister
+                                est connue pour son influence politique,
+                                sa richesse et son ambition.
+                            </p>
+
+                            <span class="maison-nom">
+                                CASTRERLY ROCK
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TARGARYEN -->
+                    <div class="carousel-item">
+
+                        <div class="maison-card targaryen">
+
+                            <span class="sigle">🐉</span>
+
+                            <h3>MAISON TARGARYEN</h3>
+
+                            <h4>FEU ET SANG</h4>
+
+                            <p>
+                                Ancienne dynastie royale, les Targaryen
+                                sont associés aux dragons et à la conquête.
+                                Daenerys veut reconquérir le trône
+                                de ses ancêtres.
+                            </p>
+
+                            <span class="maison-nom">
+                                DRAGONSTONE
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOUTON PRECEDENT -->
+                <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#carouselMaisons"
+                        data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"
+                          aria-hidden="true"></span>
+
+                    <span class="visually-hidden">
+                        Précédent
+                    </span>
+
+                </button>
+
+
+                <!-- BOUTON SUIVANT -->
+                <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#carouselMaisons"
+                        data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"
+                          aria-hidden="true"></span>
+
+                    <span class="visually-hidden">
+                        Suivant
+                    </span>
+
+                </button>
+
+
+                <!-- INDICATEURS -->
+                <div class="carousel-indicators">
+
+                    <button type="button"
+                            data-bs-target="#carouselMaisons"
+                            data-bs-slide-to="0"
+                            class="active"
+                            aria-current="true"
+                            aria-label="Stark"></button>
+
+                    <button type="button"
+                            data-bs-target="#carouselMaisons"
+                            data-bs-slide-to="1"
+                            aria-label="Lannister"></button>
+
+                    <button type="button"
+                            data-bs-target="#carouselMaisons"
+                            data-bs-slide-to="2"
+                            aria-label="Targaryen"></button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>GAME OF THRONES</h2>
+
+        <p>
+            « Le pouvoir se gagne dans le sang et le feu »
+        </p>
+
+        <span>
+            Projet de présentation - Univers du Trône de Fer
+        </span>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>
