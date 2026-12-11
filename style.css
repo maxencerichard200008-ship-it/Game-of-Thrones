@@ -1,0 +1,309 @@
+
+/* =================================
+   NAVIGATION
+================================= */
+
+.navigation {
+    background-color: #202020;
+    border-bottom: 1px solid #55402B;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #D4AF70 !important;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #F1EBDD !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #D4AF70 !important;
+}
+
+
+/* =================================
+   TITRES DES PAGES
+================================= */
+
+.page-header {
+    text-align: center;
+    padding: 75px 20px 55px;
+}
+
+.page-header h1 {
+    color: #D4AF70;
+    font-size: 42px;
+    letter-spacing: 4px;
+    margin: 20px 0;
+}
+
+.page-header p {
+    color: #C4BDB2;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =================================
+   PERSONNAGES - BOOTSTRAP CARDS
+================================= */
+
+.personnages-section {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.character-card {
+    background-color: #202020;
+    border: 1px solid #40352B;
+    color: #F1EBDD;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.character-card:hover {
+    transform: translateY(-7px);
+    border-color: #D4AF70;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.character-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.character-card .card-body {
+    padding: 25px;
+}
+
+.character-card .card-title {
+    color: #D4AF70;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.character-card .role {
+    color: #B52A32;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.character-card .card-text {
+    color: #C4BDB2;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.character-card blockquote {
+    color: #D4AF70;
+    font-style: italic;
+    border-left: 3px solid #8B1E24;
+    padding-left: 12px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   PAGE SAISONS
+================================= */
+
+.saisons-section {
+    padding-bottom: 60px;
+}
+
+/* CHIFFRES */
+
+.stat-card {
+    background-color: #202020;
+    border: 1px solid #55402B;
+    border-radius: 8px;
+    text-align: center;
+    padding: 25px;
+}
+
+.stat-card h2 {
+    color: #D4AF70;
+    font-size: 35px;
+}
+
+.stat-card p {
+    color: #C4BDB2;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   CHRONOLOGIE
+================================= */
+
+.timeline-section,
+.table-section {
+    margin-top: 100px;
+}
+
+.timeline-section h2,
+.table-section h2 {
+    color: #D4AF70;
+    font-size: 30px;
+    margin: 20px 0 35px;
+}
+
+.timeline {
+    border-left: 2px solid #8B1E24;
+    margin-left: 15px;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+    display: flex;
+    gap: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background-color: #D4AF70;
+    border-radius: 50%;
+}
+
+.timeline-date {
+    color: #D4AF70;
+    font-weight: bold;
+    min-width: 45px;
+}
+
+.timeline-item h3 {
+    color: #F1EBDD;
+    font-size: 19px;
+}
+
+.timeline-item p {
+    color: #AAA197;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   TABLEAU BOOTSTRAP
+================================= */
+
+.table-section {
+    margin-bottom: 60px;
+}
+
+.table-description {
+    color: #C4BDB2;
+    margin-bottom: 25px;
+}
+
+.table {
+    border-color: #55402B;
+    text-align: center;
+    min-width: 750px;
+}
+
+.table thead th {
+    background-color: #8B1E24;
+    color: white;
+    padding: 18px 12px;
+    font-size: 13px;
+}
+
+.table tbody td {
+    background-color: #202020;
+    color: #F1EBDD;
+    padding: 17px 12px;
+    font-size: 14px;
+}
+
+.table tbody tr:hover td {
+    background-color: #332323;
+    color: #D4AF70;
+}
+
+.score {
+    color: #D4AF70;
+    font-weight: bold;
+    border: 1px solid #8B1E24;
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+
+.source-note {
+    color: #8D8479;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   FOOTER COMMUN
+================================= */
+
+footer {
+    text-align: center;
+    border-top: 1px solid #55402B;
+    margin-top: 80px;
+    padding: 45px 10px;
+}
+
+footer h2 {
+    color: #D4AF70;
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #F1EBDD;
+    font-style: italic;
+    margin: 15px 0;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    .page-header {
+        padding: 50px 10px 35px;
+    }
+
+    .character-card img {
+        height: 300px;
+    }
+
+    .timeline-item {
+        gap: 15px;
+    }
+
+    .timeline-section h2,
+    .table-section h2 {
+        font-size: 24px;
+    }
+
+}
